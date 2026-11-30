@@ -3,10 +3,10 @@
   {
    "lang": "ru",
    "name": "Полный русский словарь",
-   "version": 1,
+   "version": 2,
    "file": "packs/ru_full.zip",
-   "size": 4242499,
-   "sha256": "62b00bcea9fc6db0d0779f7ae2049820ccfe628e971010ed77e4c69462666e9f"
+   "size": 4372985,
+   "sha256": "e71253a64d462d2f60507fadd2191127aeeb8fbbfbf54e99967cb54a2d7a3436"
   },
   {
    "lang": "uk",
