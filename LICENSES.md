@@ -26,3 +26,13 @@ book references are left out unless they also take Kyrgyz endings (директ�
 its dictionary can still be loaded in the app from the plugin's own .apk file.
 
 > TODO: check this table against the build script of `ru_full.zip` (the original build folder was lost).
+
+## «Корпус» packs (packs/ru_corpus.zip, packs/en_corpus.zip)
+
+Licence: CC BY-SA 4.0. Built by tools/build_corpus.py from:
+1. Leipzig Corpora Collection, Universität Leipzig (CC BY 4.0): rus-ru_web-public_2019_1M, eng-com_web-public_2018_1M — https://wortschatz.uni-leipzig.de/en/download
+   D. Goldhahn, T. Eckart, U. Quasthoff: Building Large Monolingual Dictionaries at the Leipzig Corpora Collection: From 100 to 200 Languages. LREC 2012.
+2. FrequencyWords, Hermit Dave, OpenSubtitles 2018 (CC BY-SA 4.0) — https://github.com/hermitdave/FrequencyWords
+3. Tatoeba sentences (CC BY 2.0 FR) — https://tatoeba.org/
+
+Changes: frequencies of 1 and 2 normalised and averaged, alphabet letters only, rare forms and cut-off fragments dropped, case from the web corpus; next words from Leipzig neighbour pairs and Tatoeba sentence pairs/triples.

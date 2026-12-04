@@ -39,6 +39,24 @@
    "file": "packs/ky_full.zip",
    "size": 798349,
    "sha256": "25bfadd038e78b246958c94edeaadfc726088df40a0e844d0642afb145389804"
+  },
+  {
+   "lang": "ru",
+   "kind": "corpus",
+   "name": "Корпус: русский (Leipzig + субтитры + Tatoeba)",
+   "version": 1,
+   "file": "packs/ru_corpus.zip",
+   "size": 5738502,
+   "sha256": "6cbcace658fc351ee8bc4b996e7cba5cf4bd348de4ff5cc77ea497f6fa3d08b2"
+  },
+  {
+   "lang": "en",
+   "kind": "corpus",
+   "name": "Corpus: English (Leipzig + subtitles + Tatoeba)",
+   "version": 1,
+   "file": "packs/en_corpus.zip",
+   "size": 3975884,
+   "sha256": "35b6a94c70746669f45544d77789b96e767eb94c06da3cb19b0f9c8ab97b810f"
   }
  ]
 }

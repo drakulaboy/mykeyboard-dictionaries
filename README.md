@@ -52,3 +52,15 @@ an older version. It checks the SHA-256 after downloading.
 ## Sources and licences
 
 See `LICENSES.md`.
+
+## «Корпус» packs (a separate word source)
+
+Words and next words counted in real texts: the Leipzig web corpus, OpenSubtitles (FrequencyWords)
+and Tatoeba sentences. They are not mixed into the full dictionary. In the app, the language card has
+«📰 Корпус», where you choose where suggestions come from: our dictionary, the Корпус, or both
+(app 1.9.9.351 or newer). Built with `tools/build_corpus.py`. Licence and sources: see LICENSES.md.
+
+| Language | File | Version |
+|---|---|---|
+| Русский | `packs/ru_corpus.zip` | 1 |
+| English | `packs/en_corpus.zip` | 1 |
